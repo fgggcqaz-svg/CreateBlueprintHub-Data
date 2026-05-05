@@ -1,0 +1,58 @@
+[
+  {
+    "id": "iron_farm_v2",
+    "name": "[1.20.1] 自动刷铁机 v2.0",
+    "author": "MechanicalMaster",
+    "description": "基于机械动力 (Create) 的全自动刷铁机。产率高达每小时 1200 铁锭。需要：鼓风机、熔岩、洗矿系统。",
+    "downloadUrl": "https://example.com/files/iron_farm.nbt",
+    "version": "1.20.1",
+    "dependencies": [
+      "create"
+    ]
+  },
+  {
+    "id": "steam_engine_core",
+    "name": "紧凑型 8 级蒸汽机组",
+    "author": "SteamBoy",
+    "description": "提供 131,072 SU 的强大动力。全自动补充燃料和水，体积仅 5x5x8。",
+    "downloadUrl": "https://example.com/files/steam_engine.nbt",
+    "version": "1.19.2",
+    "dependencies": [
+      "create"
+    ]
+  },
+  {
+    "id": "brass_sorting_system",
+    "name": "黄铜精密分拣流水线",
+    "author": "LogisticExpert",
+    "description": "支持 64 种物品的快速分拣，利用智能过滤器和机械手实现高效仓储管理。",
+    "downloadUrl": "https://example.com/files/sorting.nbt",
+    "version": "1.20.1",
+    "dependencies": [
+      "create"
+    ]
+  },
+  {
+    "id": "andesite_casing_factory",
+    "name": "安山岩机壳自动产线",
+    "author": "Greebly",
+    "description": "从安山岩和铁粒开始的全自动产线，完美对齐方块边界，适合生存初期建设。",
+    "downloadUrl": "https://example.com/files/andesite_factory.nbt",
+    "version": "1.20.1",
+    "dependencies": [
+      "create"
+    ]
+  },
+  {
+    "id": "train_station_hub",
+    "name": "欧式风格中心火车站",
+    "author": "Architect_X",
+    "description": "极具美感的火车站建筑蓝图。包含 4 条轨道、自动到站播报和 Create Steam 'n' Rails 兼容轨道。",
+    "downloadUrl": "https://example.com/files/train_hub.nbt",
+    "version": "1.20.1",
+    "dependencies": [
+      "create",
+      "snr"
+    ]
+  }
+]
